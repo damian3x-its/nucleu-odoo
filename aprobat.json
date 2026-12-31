@@ -1,0 +1,12 @@
+{
+ "format": 1,
+ "pilot": "humbaur",
+ "magazine": {
+  "humbaur": {
+   "serie": "19.0",
+   "stare": "aprobat",
+   "commit": "dbfda271cb8f599b50d5e7af58388c0bd81c13cd",
+   "data": "2026-12-29T17:15:24+00:00"
+  }
+ }
+}
