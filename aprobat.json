@@ -5,8 +5,11 @@
   "humbaur": {
    "serie": "19.0",
    "stare": "aprobat",
-   "commit": "dbfda271cb8f599b50d5e7af58388c0bd81c13cd",
-   "data": "2026-12-29T17:15:24+00:00"
+   "commit": "2eddc5bb36a95e30bf93c6689028bbded925108f",
+   "data": "2026-12-31T12:14:37+00:00",
+   "suprapuneri": 0,
+   "incercat": "2026-12-31T18:52:04+02:00"
   }
- }
+ },
+ "scris": "2026-12-31T18:52:04+02:00"
 }
