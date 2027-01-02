@@ -10,6 +10,31 @@
    "suprapuneri": 0,
    "incercat": "2027-01-01T21:59:59+02:00",
    "site": "https://www.humbaur.ro"
+  },
+  "lkp": {
+   "serie": "19.0",
+   "stare": "neîncercat",
+   "commit": "dbfda271cb8f599b50d5e7af58388c0bd81c13cd"
+  },
+  "rollconnect": {
+   "serie": "19.0",
+   "stare": "neîncercat",
+   "commit": "3a7e5239de306547f6c953d7534b0535fe2270ec"
+  },
+  "damianex": {
+   "serie": "19.0",
+   "stare": "neîncercat",
+   "commit": "ee4370acb7cb176e6149db8e4eef7463ea151049"
+  },
+  "roferme": {
+   "serie": "18.0",
+   "stare": "neîncercat",
+   "commit": "67022c0f6ae7804ba5b82c89e6c0a75a97c42c55"
+  },
+  "helen": {
+   "serie": "20.0",
+   "stare": "neîncercat",
+   "commit": "6e81340f00ffa5b9bf1fff8028dd666c4f379d70"
   }
  },
  "scris": "2027-01-01T22:00:02+02:00",
