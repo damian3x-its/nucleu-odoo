@@ -13,8 +13,11 @@
   },
   "lkp": {
    "serie": "19.0",
-   "stare": "neîncercat",
-   "commit": "dbfda271cb8f599b50d5e7af58388c0bd81c13cd"
+   "stare": "aprobat",
+   "commit": "51ba8f30e7f886db50dae80b3753b59d0476e65a",
+   "suprapuneri": 0,
+   "data": "2027-01-02T00:40:45+00:00",
+   "incercat": "2027-01-02T07:04:24+02:00"
   },
   "rollconnect": {
    "serie": "19.0",
@@ -40,6 +43,6 @@
    "commit": "6e81340f00ffa5b9bf1fff8028dd666c4f379d70"
   }
  },
- "scris": "2027-01-02T05:17:53+02:00",
+ "scris": "2027-01-02T07:04:24+02:00",
  "terminat": "2027-01-01T22:00:02+02:00"
 }
