@@ -1,1 +1,14 @@
-{"format": 1, "pilot": "humbaur", "magazine": {"agrotrac": {"serie": "19.0", "stare": "neîncercat"}}}
+{
+ "format": 1,
+ "pilot": "humbaur",
+ "magazine": {
+  "agrotrac": {
+   "serie": "19.0",
+   "stare": "aprobat",
+   "commit": "e708d02068a8a57246c44ebb5ac7d743c7dda4a6",
+   "data": "2027-01-02T09:35:13+00:00",
+   "incercat": "2027-01-02T14:50:28Z"
+  }
+ },
+ "terminat": "2027-01-02T14:50:28Z"
+}
